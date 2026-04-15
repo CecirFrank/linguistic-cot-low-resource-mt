@@ -1,0 +1,5 @@
+Métrica,Con CoT (Media ± Std),Sin CoT (Media ± Std),Mejora (%),Mejor Resultado
+BLEU-4,69.45 ± 3.60,13.14 ± 2.58,+428.4%,74.26
+chrF,83.79 ± 1.79,30.88 ± 2.01,+171.3%,86.54
+METEOR,80.78 ± 1.65,25.09 ± 2.45,+221.9%,83.52
+BERTScore,93.53 ± 0.65,75.48 ± 1.12,+23.9%,94.70
